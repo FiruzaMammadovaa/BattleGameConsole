@@ -8,5 +8,6 @@ namespace BattleGameConsole
 {
     internal interface IAttack
     {
+        void Attack(Character Enemy);
     }
 }
